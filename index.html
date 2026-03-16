@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Async Weather Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main">
+
+<h2>☀️ Async Weather Tracker</h2>
+
+<div class="top-section">
+
+<div class="card">
+<h4>Search City</h4>
+
+<input type="text" id="cityInput" placeholder="Enter city name">
+<button id="searchBtn">Search</button>
+
+<h5>Search History</h5>
+<div id="history"></div>
+
+</div>
+
+
+<div class="card weather">
+<h4>Weather Info</h4>
+
+<p id="city"></p>
+<p id="temp"></p>
+<p id="condition"></p>
+<p id="humidity"></p>
+<p id="wind"></p>
+
+<p id="error" class="error"></p>
+
+</div>
+
+</div>
+
+
+<div class="console-card">
+
+<h4>Console – Event Loop</h4>
+<pre id="consoleLogs"></pre>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
